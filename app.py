@@ -28,9 +28,11 @@ def load_faqs():
 @app.route("/", methods=["GET", "POST"])
 def home():
     answer = ""
-    
+
     if request.method == "POST":
-        user_question = request.form.get("question", "").lower()
+        user_question = request.form.get(
+            "question", ""
+        ).lower().strip()
 
         faqs = load_faqs()
 
@@ -39,16 +41,21 @@ def home():
 
         for faq in faqs:
             keywords = faq["question"].lower().split()
-            score = sum(1 for word in keywords if word in user_question)
+
+            score = sum(
+                1 for word in keywords
+                if word in user_question
+            )
 
             if score > highest_score:
                 highest_score = score
                 best_match = faq
 
-        if best_match:
+        # Day 9: Answer only from the FAQ
+        if best_match and highest_score > 0:
             answer = best_match["answer"]
         else:
-            answer = "Sorry, I could not find an answer. Please try another question."
+            answer = "UNKNOWN"
 
     return render_template("index.html", answer=answer)
 

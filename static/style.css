@@ -7,99 +7,185 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f7fb;
-    color: #333;
-    line-height: 1.6;
+    background: linear-gradient(135deg, #eee7ff, #fff0e8);
+    min-height: 100vh;
+    padding: 30px 15px;
+    color: #38304f;
 }
 
-.container {
-    max-width: 850px;
-    margin: 50px auto;
-    padding: 30px;
-    background-color: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+.main-container {
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 12px 35px rgba(87, 65, 130, 0.15);
+}
+
+/* Header */
+
+header {
+    text-align: center;
+}
+
+.welcome {
+    display: inline-block;
+    background: #fce7d6;
+    color: #b45336;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
 h1 {
+    color: #7652b5;
+    font-size: 34px;
+    margin: 18px 0 10px;
+}
+
+header p {
+    color: #777087;
+    font-size: 15px;
+}
+
+/* College Image */
+
+.campus-image {
     text-align: center;
-    color: #2563eb;
-    margin-bottom: 15px;
+    margin: 25px 0;
 }
 
-h2 {
-    color: #1e40af;
-    margin-bottom: 12px;
+.campus-image img {
+    width: 100%;
+    max-width: 350px;
+    height: 190px;
+    object-fit: contain;
 }
 
-p {
-    margin-bottom: 15px;
+/* Question Section */
+
+.question-section {
+    background: #faf7ff;
+    border: 1px solid #eee5ff;
+    padding: 28px;
+    border-radius: 20px;
+    text-align: center;
 }
 
-form {
-    margin-top: 25px;
-}
-
-label {
-    display: block;
-    font-weight: bold;
+.question-section h2 {
+    color: #65439c;
+    font-size: 23px;
     margin-bottom: 8px;
 }
 
-input[type="text"],
-textarea {
+.question-section p {
+    color: #827b91;
+    margin-bottom: 22px;
+}
+
+input[type="text"] {
     width: 100%;
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 16px;
-    margin-bottom: 15px;
-}
-
-input:focus,
-textarea:focus {
+    padding: 16px;
+    border: 2px solid #e4d9f7;
+    border-radius: 12px;
+    font-size: 15px;
     outline: none;
-    border-color: #2563eb;
+    background: white;
+    margin-bottom: 18px;
 }
 
-button {
-    background-color: #2563eb;
-    color: white;
+input[type="text"]:focus {
+    border-color: #9670d2;
+}
+
+/* ASK Button */
+
+.ask-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin: 5px auto 0;
+    padding: 10px 28px;
+
     border: none;
-    padding: 12px 22px;
-    border-radius: 6px;
+    border-radius: 15px;
+    background: #f7cbb7;
+
+    color: #863e2c;
+    font-size: 20px;
+    font-weight: bold;
+
     cursor: pointer;
-    font-size: 16px;
+    transition: 0.3s ease;
 }
 
-button:hover {
-    background-color: #1d4ed8;
+.ask-button img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
 }
+
+.ask-button span {
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+.ask-button:hover {
+    background: #f4b99f;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(190, 100, 70, 0.2);
+}
+
+/* Answer Section */
 
 .answer {
     margin-top: 25px;
-    padding: 18px;
-    background-color: #eff6ff;
-    border-left: 4px solid #2563eb;
-    border-radius: 6px;
+    padding: 25px;
+    background: #f1eaff;
+    border-left: 5px solid #9670d2;
+    border-radius: 15px;
 }
 
-a {
-    color: #2563eb;
-    text-decoration: none;
+.answer h2 {
+    color: #65439c;
+    margin-bottom: 12px;
 }
 
-a:hover {
-    text-decoration: underline;
+.answer p {
+    color: #51476b;
+    line-height: 1.8;
 }
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #9990a9;
+    font-size: 13px;
+}
+
+/* Mobile Design */
 
 @media (max-width: 600px) {
-    .container {
-        margin: 20px;
-        padding: 20px;
+
+    .main-container {
+        padding: 22px;
     }
 
     h1 {
-        font-size: 24px;
+        font-size: 27px;
+    }
+
+    .question-section {
+        padding: 20px;
+    }
+
+    .campus-image img {
+        height: 150px;
     }
 }

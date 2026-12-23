@@ -1,35 +1,87 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>College FAQ Helper</title>
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>My Campus Buddy</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
 </head>
+
 <body>
 
-    <div class="container">
-        <h1>College FAQ Helper</h1>
+    <div class="main-container">
 
-        <p>Welcome! Ask your college-related questions below.</p>
+        <!-- Header -->
+        <header>
+            <span class="welcome">WELCOME TO YOUR CAMPUS</span>
 
-        <form method="POST">
-            <label for="question">Enter your question:</label>
+            <h1>College FAQ Helper</h1>
 
-            <input type="text" id="question" name="question"
-                   placeholder="Type your question here..." required>
+            <p>Your friendly assistant for all college questions!</p>
+        </header>
 
-            <button type="submit">Ask Question</button>
-        </form>
-
-        {% if answer %}
-        <div class="answer">
-            <h2>Answer:</h2>
-            <p>{{ answer }}</p>
+        <!-- College Image -->
+        <div class="campus-image">
+            <img
+                src="{{ url_for('static', filename='campus-buddy.png') }}"
+                alt="College illustration">
         </div>
+
+        <!-- Question Section -->
+        <section class="question-section">
+
+            <h2>How can I help you today?</h2>
+
+            <p>Ask anything about your college.</p>
+
+            <form method="POST">
+
+                <input
+                    type="text"
+                    id="question"
+                    name="question"
+                    placeholder="Type your question here..."
+                    required
+                >
+
+                <!-- Ask Button -->
+                <button type="submit" class="ask-button">
+
+                    <img
+                        src="{{ url_for('static', filename='campus-buddy-button.png') }}"
+                        alt="Campus Buddy">
+
+                    <span>ASK</span>
+
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Answer Section -->
+        {% if answer %}
+
+        <section class="answer">
+
+            <h2>💡 Your Answer</h2>
+
+            <p>{{ answer }}</p>
+
+        </section>
+
         {% endif %}
+
+        <!-- Footer -->
+        <footer>
+            Made with ❤️ for students
+        </footer>
+
     </div>
 
 </body>
