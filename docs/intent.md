@@ -1,24 +1,29 @@
+
 # Intent
 
 ## Problem
-Students need accurate information about college rules and facilities. They may face accuracy problems while searching for information on the college website.
+Students need accurate information about college rules and facilities. They may face accuracy problems while searching for information on the college website. Office staff also spend time answering repeated questions.
 
 ## Users
-Students of our college.
+1. Students of our college.
+2. College office staff.
 
 ## What we want
 A web page where students can ask questions and get short, accurate answers about college rules and facilities, such as library timings, hostel information, attendance rules and bus pass information.
+
+Office staff can benefit by reducing repeated questions from students.
 
 ## Success
 - A student gets an answer within 5 seconds.
 - The app provides answers only from the approved college FAQ.
 - The app never invents a college rule.
+- Students can find college information easily.
 
 ## Not in this version
-- General knowledge questions.
 - Login and student records.
 - Fee payment.
 - Voice features.
+- General knowledge questions.
 
 ## Limits
 - Only college-related questions are answered.
@@ -29,5 +34,5 @@ A web page where students can ask questions and get short, accurate answers abou
 ## Unknown questions
 "I don't know. Please contact the college office."
 
-Approved by: _Mrs.M.ShanmugaPriya
-Date:28.12.2026
+Approved by: Mrs.M.Shanmugapriya
+Date: 28-12-2026
